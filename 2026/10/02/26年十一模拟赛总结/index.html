@@ -1,0 +1,407 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>26年十一模拟赛总结 | 山重水复疑无路，柳暗花明又一村。</title><meta name="author" content="Zsy_2008"><meta name="copyright" content="Zsy_2008"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="Here&#39;s something encrypted, password is required to continue reading.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="26年十一模拟赛总结">
+<meta property="og:url" content="http://example.com/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/index.html">
+<meta property="og:site_name" content="山重水复疑无路，柳暗花明又一村。">
+<meta property="og:description" content="Here&#39;s something encrypted, password is required to continue reading.">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://example.com/img/avatar.jpg">
+<meta property="article:published_time" content="2026-10-02T14:22:08.000Z">
+<meta property="article:modified_time" content="2026-10-02T15:17:12.330Z">
+<meta property="article:author" content="Zsy_2008">
+<meta property="article:tag" content="acm比赛总结">
+<meta property="article:tag" content="日记">
+<meta property="article:tag" content="模拟赛总结">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://example.com/img/avatar.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "26年十一模拟赛总结",
+  "url": "http://example.com/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/",
+  "image": "http://example.com/img/avatar.jpg",
+  "datePublished": "2026-10-02T14:22:08.000Z",
+  "dateModified": "2026-10-02T15:17:12.330Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zsy_2008",
+      "url": "http://example.com"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="http://example.com/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.1.260810"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '26年十一模拟赛总结',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 目录</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我们</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/avatar.jpg" alt="Logo"><span class="site-name">山重水复疑无路，柳暗花明又一村。</span></a><a class="nav-page-title" href="/"><span class="site-name">26年十一模拟赛总结</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 目录</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我们</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">26年十一模拟赛总结</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-10-02T14:22:08.000Z" title="发表于 2026-10-02 22:22:08">2026-10-02</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-10-02T15:17:12.330Z" title="更新于 2026-10-02 23:17:12">2026-10-02</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/">比赛总结</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/2026%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B/">2026十一模拟赛</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><div class="hbe hbe-container" id="hexo-blog-encrypt"
+     data-hbe-format="4"
+     data-wpm="Oh, this is an invalid password. Check and try again, please."
+     data-whm="Oh, this is an invalid password. Check and try again, please."
+     data-salt="0b02e8525fa5cf49d7d8b1fcc02198cba80b5cc3104842f023a89396fbe9b21a"
+     data-nonce="3b4b6a61989ef0069bc9f3ea"
+     data-kdf-iterations="250000"
+     data-auto-save="false">
+  <script id="hbeData" type="hbeData">
+    994eea657622016888386b7a891f30052e9d620dcd70ed7e7b5bbd6eb0f8250895fe1c39cb66b7a76294ae6340ec1c9545307192ea040af37f129775cee17067c99a173df90d8cbd6a0c82802495dbb82a0f6d7df9baaea6d8be02674f7c004c50ec3ae27f8ab58d0cf243929567b85fcd57b94f7c1e576a079213c7de878a0e4480d27cf21c4b1a8317a8bf998831f8e05ea8bfb4bf09ec9487c6171da34440fcdb80fd3317d0aa382e1596f0813972a297f5d01df8447fd501928317d0a8552d11e92579830aa277da499644b7e3908984f8286587b475577cb8f0d3d216a680d7c32c75cb1a3eb4850a6d16a2eb8357d07d5ed75c428a23c8e1d0eb36182d33b61417a50ed11efcf2ec5af7f015ac031fa39fcca8d85d366dddc3b5dc5e87c18e025da193c80eaf8ae160e1301244e94c3e9c4e286c910b0869ef2c7ed710d5d1b6a237597422330528815c7dcb2618ccd0721ba03e9cb267b42b6de0665b7f07a333ca452c68c19aa998cc9b72bd3333ef7413f19f92404bf0641d7eabbf26ba10d2b2540e2f1bd614cfca97f646f03f544b17b940b71c1b996932c5ca4b087b7680373b3bf0e7339818d5685bb6d1ec662adcec03b3ade42444fff9273f9acb1b2f4373c71219feb03018beba3e3f75444f5555075c19a40f624b3855ab6d4de466385cda80047ba7e2f8e52a275225f156a5a069aa489e040d4d9cd9881cd6d88ed294297dfabab4f3950ef8d8e6e5399facb3999bb8d29563623d9247093c100948b659fe6f518c414c627bad9877616a32744d77a44a543b251a3dd13d072eacd068288d66eae759f981cb629f53c0b4b78fe31ceb35e02ba50f2dcf726802867530d801761e382f70e4757977f5febe8b14c3042d415d3ec833f9e91fd95b3b28ab81e1315263b8f6fa858c41ccb572febfcacc5071f69a5bceb4e9c72ce50c743bed02d13ffa58e88c6d45eee98c33edc271477cc0c83e1781f50ffad81dcf90bf6ed376111db3eb92e7fb3d295c0b302eb4b36df61ed12edda00c4095ad03a2f26bdc423733b4f929a23f8d4fcc47f5adc2d652b2f403f48ddd075ca837cba671aa7b12f7eb1101afea2a808959791294878f24b31f782f928956476d6df233667ba6a9a25bc88bea636a8a52bbd7024d9165ebcdb1060c9a82daaafb265474dae8a0a24f6c277fa2b59dc416e077319b84391a3afecbc2788f6c4b3c4ca27c3b2bcc79c7de7669856f8b9780a87acf5cff911f54da36d665621b23ed1a5837003575dd97f1068740fb800742ab31e55c05a3132f3cd1cbd55049325a982c000029d5f3270551653f5d899e86ab3bfdc58bb97711df5eb9727c19cb25d09b7b4e124eeba5eab887d77e8cd605f3829dd9744f5b1b58a58bc143c8a24d9bd138aa16b88cfa9a8fc8829a845df7a8492b9094c32737b762ba87461b442b9b01bc74b76b0e69ff60a32791ea76b9fb540a335313b74715f0d7bd3120843333f924fa6ba3bd6ced2baaf053240c24c664beb2d4d70ef00af13e1b0cfbe46f8f3e58fa36d2b539a514e9d1d0b02a34872777cd398dd36e533387e5d147b4cd97d8b22abe04e408b795022bf5f4ebf9131f10382089229410aaa3a03c19e0c3b4543db73775a714291b3bfeab3dc3c9882241e4ef137c84faf1510e053c290546e7b4c44878fe16a6a322f21a75247a9731c6eb5861cf3b9af7e45c8fddb00af2589dad93431fde13a7c944caaab382b3279dc4259f7ecc1cc067169be202104397a2a6d13e029b7c50aa2d5c7e33dcf177e778955bc8a90dba55fe62cbd70602b728e959972f726d50ab44393be9ff663d2404ed609e2db332a089c74dbe56e6127b8abcf6429d4357ba5e36ddc0aceecbcc95c050a5dcc6fa6b9a6ac1229be72d0cbfb0f5ff6cfc9b15dd986a2d98b6415ee4bdc94eeb21a78aadb31b2dd3cfc615039ee3e06ef60ae652d26255a297d9a15b9492bd8e2a69e1871dfe9048cb20534a8b1cf4d396f0d21b03c1a12461424420a8bb797cb8eb1010d7cb7e2070b5df5069faf949be4ea054e61461f302bc961d0ae7c874c4e3f25cfb2f56537140c8a4c007b875ab18af8cbc358b11e70655c2af5c05a1cd6a47b96a4e76f8a75a4037327db6ce3e5cf7892c35489876fe228e286d9b3317c859d4f4f6806688b52ed288892679437a9906aa1ab160970c801dbc8b3e8d810c0f0a7ceaedda2eee756ffb077a1e5bbfb504ac371d5e8596a761a3beb848ef9c392668c6cb101f7d825e0daa9accdad51aa7fa402d3f54e9d7ca8a8eec695c2acf6a5484c57c7793b2f0294bd7feb99f458ce23425f929452346f99ef31e7072d97b4c26cc252d4e1eee1cc4c412a2556e35aacf034e96d0a183989f89d29f34a0e6ab939374b982a3d3a0661cde9acebeb1240a0a2aaef5c5023ebe6d4e3c904fea1d1020c97cc1a8358a49f53692fe7e8e90def667384131f49da6c7e3de3dd011266df3475bc4c9915ce07bfa1ea248ddac304179c09f3c603396ed10f9345f42df88bbbf42025e31dca7988c5e8f464499e342fbce53ac819663b3a1e7f7181228023a5043fd248edf351d34da56dbf28851c5dbb8d8683261d41a1161caf905d11c6cba419e406760f47c0e18c409520d845cb08713bf1378dc934130dc5ad39d3ed5cb62d91d845fadb17414a167d117ff888d0f3c6b2c3a71e5a6dd36e76be6fb0680b58295d9e9cee306673a2d96e52bbb695d5eb7b7b7abefe87eaea8f9ef5b71f83a8552fe3d4503fa5cc0ff9d00faa78350c16da76e863d9bc79a896a1c9c81a22ed5a8f8dcc1d5084720c9fede7ac44d7c42085b459bdd481ee18206fc798783493e888b848d06b8d5b17d5a6fa82c272eab02d5e099768ef6a5f47358c583ef5491831faeb2808fe179652da208767d63c82a4b27e8c2894f0e9e36d3fae0b2921922ff89cf1cf6d2856ef17bb7a1359e0720bc50dc75cd3f40b658d07126406dfe22c2f3f8e546f078a4a1e032c45c014cdb0223d1f0123f56908d631e03b37fa5ff064e3c3e5041e4b5e6a333177feaad8b58427d97d117871142ae06a7bee690ea1fab242837a2aae039d2545312089eebe11b9fc3dccec3789851b49134496bef35f6e2b56cdd26ec78b67461923f7dfada42aa2f86bad34bfbde0174e494e883dcccd40a1f308c8d6acd96b8543e8573663a1b73f19ca384636a40f98055bc9180633f58671d06f057fd1bd5003c9ee3d307495d0c8b109d55b51a0c41bb2f61930f070524af409ff34221d9abf1c9bb4924e92feb0a1e2c71390bb73dfb6a4d8fb0cdb4b75444166851bcefbbf6985febe73e5405cd881a2d53fd5e78d419e3c4e9a19f65a1329c5df3dad5921fe9d5b2881d90415b9ab3964fbb962fbd9a0b1c87b702ad70ef549e541921629a423b34899b62ad1a0d1ca82c000532a02c2d0a45904abbf265f6a6cdbc00e6cd0b89caaa2136bcf52170211f878689023791eaac51fe610a0b9147efb6fa9d7dd6c99041ad3dd1c8d50b9e5f533843a7e89addf09205117d45e67401bfe02c33c8ed28edb383bb397ca5f12b576aa1c37daf0372dab8d1258353a3894f834341007a4fe155313a74e18e61aa4c02b5868844f194eaa3031d6748e8550f97d50b1cb12b12e184428c8e980d114d2b0a0fc38675c8af6f9b0d44c1c2646b4636e10a9d5eb6c579350644e860d62846b88ef9f10e4a90eb447577d05a39e8d2a12a5fa731edc0b2678739ff304a04bdb299730e02f70fe120fc97f9d894a7a997fb7fb1d2ba272e60136405d04347df955a6465cb2fddafcdcb49ed7ac77892bca99bae2bef5c2686ad4e760c904e9316895b84366ff76de2bc4f15cf6c0764b4ce1885788cf312dfa23d6ead1ddea8d07745781ebe395051ce6ff8e7f6a9f121d30b324ed020b0f4d0ba7ba5447b90b016d697bab2847960d6e47d1a2871717fc63c2f59cbfc53a7a272852b887c7331ebb4a3f00174d9aeac40e3849def2d543fcdd6b0c18e720451c93f2919273202bd100e358773ec5ffcd202c55424f8a255cc6c035a0d7307bf71f544a495825fc9d4672375578f37ef033d4bed5360191b7afaf43c220fa431b8ebdccf9e222786f9b3f73b19dc61ecf73a633559e39cc5e5a3a7576ff0bd616aa6a05d5e1978db8d499281294f57b8a6bfba0f738f567b8fc815a5e27db846b66154e9c30e0a504cb4fe71a10888fb4fee4c4edd9e143452e7ccd701fb0929e0af58e50d67fb5136507b9899ac1966f2979ca5af5b835191245f58e6f45bd7b181f1ed2aed9debe4fe6f736532ec1792eb878a0db92964b1689591fae54cd3a8b887e59cbc33bed2e8f6627a5709192a39140b188c75362545f87edc278b4b97185499164913f22022683eb0475a214249b6dbdca40f4395123ed8fdee48f4b9d394d1f6f48754470fa57bd62363976d6ac260480aea496ecfda560afe17d4210a5dec14ebf4a43b57e00d56c29f682fc17cc4575a8378c224eefaa762e335ba087e6f221dd78baacbd0dfe3cce30f01ffb22030a88f59d28a94de7c38fd098233e2b1bf3a25af53e6f99333a019cb21783f41dd71677ddcee6a84daf43655ebba7ef81c7c3d2fba14a6367e5ea31ad053e8ba70818d8193ada3d84f2d0cddcd07ed73ca36ec733a01ce7a43ca884f38337b491a748b1144df413b11466d9431c6bf08a299e1d25e94f0bd8f59c93e01e0b0ea80f9b30d4329fb77d12225bbf9b41f922b7b4f95671cec1621355bad0bf12854b9edfcf8571694b3c101eebf39f1884715058db7a036c660031113a38766aff78baa5d8ecea441c6382cb1ca875a110fdbd3cb06cce1b39e583c670fe1cf6e45b5ada79d8884ec990e10975f156474795febdabd0f0f08ce7ef3f0a241348dae60a14ace2d2e5acad7642a70065eff75dbcbde15b093225c37eec6fd90bce7fc6085d8fed75ec80d0b9608f17d4460fdaa2c4ec47d07c2cf73f19f5f5bfeb18a83786b9c606844169caac0ed878ef8dfbeffe4b8779716635103b6606edf62a0ecc9b2a917e0a4b0ecb346fc386e4fa7f436cef44e88ceaedaf0cb430ea1d1d52a0f86b33fc0b925cb68e48005a78581a526a48f42ae1404638c983405981050d9aa68c03326362609f1e130f2ac315357e5847918e439fc637edd801239b9abeaba8ea9a912c330107313c1a5067ace9bad5424dbb06303c1c326d5fbd1c76fe31db6eeb763c34532ec4b67af8568d530d99742ea4f2cd104b9f7196dbfacb22e89366bb135874d773cf0d59cb9ce5234febecb55496f63318fc41489ed9765f9646f28fac6ff6b84b6c4f86d5c99bfa5973ae0628afd7cfd21ac683a76139f0b7472ba5e357ebc15df6c8f8d79362ccc4b228c62ac170068e2cf55e85918cb4c7ddc433729e03eaf2b3c0ef45751b35cc604c805152d3bd94fab14d47b81de1744e4f042cbf9ca625b87a2efbd8c62accc03db503c0b2ff7b963ce37500d5902ace72c14034dd43d2a69f41f0d43099d89fc56f60596fadcdc5737adde81fa39b01e4a4a2fe78cd95898ef3391c18a06f69f7fd2eece519cd9d9b0ce8171ad1ffb671f39318b7eed4061c11f13b1dd066199d989846341064351987febddb50be28584e88d0bb3f80cf24028e0e504f95b4dc30b204f0eceb5f108ad7d1078847b23bdaea317e522b0f5d47c689c18c1bc29572ebc253658ff1cae468b38777519cd1635066b75a0e5d495e52351d1311f08764672e6e0da7365f78ae39013c3a0de154d640735e986d6e4faf699a2a05cd0debfd8dca65aef349346e1b18eee5e361c5e9cea5936ef50ec9ad31b748504bb2f5f2e173090e2caea9affd38f1c59828d247e6d412798d7f46c888c498299008cb7def364ed8987a24d8ac2470b1974fb26fa7ac093fd1acf2bc666dc6633c295a49b68df598dd56ddcab1007bb732f1b218a0cb5729c12a7ae368ffc63e57a08acaf7d199b7762f43d371705d8465f586f98dfa13db40b39296c2f15e8dd242be5dd78da3a56974114b6978113dbea599a1c4adc83a6f8fba70b7886fcfe806287fe77cd59acb7529e6476c7056f82c6a7418c191050bb3944ee71c21e23c37543a5d2339efd05bc11e65b9f1255944e35aca1ae0cd64284dbeafc5e9004104226a3052353c11c225da924e89a6b8ae5f0215be7e806d3ec7caaec50602a6520ec6dfc10c311fb29133e0d192d1598e39e4a1536818ba03971bd8ae5f7b09fe873554e4723b5d102e82250a6cba40e41bf3ad1a78b2e6a4d3fe26a3e3710200df76e222d1ca68eff6574cf3672406d285f2ccd33cde839a6581a978db4c66c4679bee20c69033a7135c857c6b6a2a09730c8859385a8dc48a0741cf8fc2ec0980abf8bd0048f75a67c6c14b9a488d1b21f01efea00879d766a37a3c89f59d6503dd96da835ce9c7c231bc5b208ebbece0e
+  </script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">
+      <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>
+      </label>
+    </div>
+      <button class="hbe hbe-button" type="submit">Decrypt</button>
+      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.51dd9f3b98.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css"></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="http://example.com">Zsy_2008</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="http://example.com/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/">http://example.com/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="http://example.com" target="_blank">山重水复疑无路，柳暗花明又一村。</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/acm%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/">acm比赛总结</a><a class="post-meta__tags" href="/tags/%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/">模拟赛总结</a><a class="post-meta__tags" href="/tags/%E6%97%A5%E8%AE%B0/">日记</a></div><div class="post-share"><div class="social-share" data-image="/img/avatar.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related  no-desc" href="/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/" title="icpc2026南京区域赛游记"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">icpc2026南京区域赛游记</div></div></div></a><a class="pagination-related" href="/2026/09/30/%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86%E5%92%8C%E6%AC%A7%E6%8B%89%E5%AE%9A%E7%90%86/" title="算法学习笔记 4.费马小定理和欧拉定理"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">算法学习笔记 4.费马小定理和欧拉定理</div></div><div class="info-2"><div class="info-item-1">算法学习笔记 4.费马小定理和欧拉定理Ⅰ.费马小定理1.定理内容：$a^{p - 1} \equiv 1 \pmod p$ 其中$ p \in Prime, p \nmid a$   2. 证明方法1 :设$R = \left{ i \in N | i \le p - 1\right} $则$R$中有$1,2, … ,p - 1$共$p$个元素，容易发现$R$中每个元素都和p互质现在我们证明$ \forall i ,j\in R, (i \neq j) ,\ \ \ a \cdot i$和$a \cdot  j$在模$p$意义下互不相等若存在$i \neq j$满足$a \cdot i \equiv a \cdot j \pmod p$,则a\cdot(j - i) \equiv 0  </div></div></div></a></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Zsy_2008</div><div class="author-info-description">不能逃避，这是你自己选择的命运。</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/juruozsy" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="/3825113609@qq.com" target="_blank" title="QQEmail"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a><a class="social-icon" href="https://www.luogu.com.cn/user/132005" target="_blank" title="洛谷"><i class="custom_luogu" style="color: #5B8C00;"></i></a><a class="social-icon" href="https://codeforces.com/profile/zsy_2008" target="_blank" title="Codeforces"><i class="custom_codeforces" style="color: #1F8ACB;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content toc-div-class" style="display:none"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#%E5%9B%BD%E5%BA%86%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93"><span class="toc-number">1.</span> <span class="toc-text">国庆模拟赛总结</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A0-%E8%B5%9B%E5%89%8D%E5%B0%8F%E8%AE%B0"><span class="toc-number">1.1.</span> <span class="toc-text">Ⅰ 赛前小记</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A1-Day-1"><span class="toc-number">1.2.</span> <span class="toc-text">Ⅱ Day 1</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/" title="icpc2026南京区域赛游记">icpc2026南京区域赛游记</a><time datetime="2026-11-10T03:02:27.000Z" title="发表于 2026-11-10 11:02:27">2026-11-10</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" title="26年十一模拟赛总结">26年十一模拟赛总结</a><time datetime="2026-10-02T14:22:08.000Z" title="发表于 2026-10-02 22:22:08">2026-10-02</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/30/%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86%E5%92%8C%E6%AC%A7%E6%8B%89%E5%AE%9A%E7%90%86/" title="算法学习笔记 4.费马小定理和欧拉定理">算法学习笔记 4.费马小定理和欧拉定理</a><time datetime="2026-09-30T03:38:51.000Z" title="发表于 2026-09-30 11:38:51">2026-09-30</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/27/%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-%E4%BD%8D%E6%93%8D%E4%BD%9C/" title="算法学习笔记 3.位操作">算法学习笔记 3.位操作</a><time datetime="2026-09-27T12:24:46.000Z" title="发表于 2026-09-27 20:24:46">2026-09-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/26/hello-world/" title="Hello World">Hello World</a><time datetime="2026-09-26T10:37:58.822Z" title="发表于 2026-09-26 18:37:58">2026-09-26</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By Zsy_2008</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.1.260810</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.1.260810"></script><script src="/js/main.js?v=5.7.1.260810"></script><div class="js-pjax"><script>(() => {
+  const changeScriptToMath = article => {
+    article.querySelectorAll('script[type^="math/tex"]').forEach(el => {
+      const display = /mode=display/.test(el.type)
+      const node = document.createElement(display ? 'div' : 'span')
+      node.textContent = display
+        ? `$$${el.textContent}$$`
+        : `$${el.textContent}$`
+      el.parentNode.replaceChild(node, el)
+    })
+  }
+
+  const loadMathjax = () => {
+    const article = document.getElementById('article-container')
+    if (!article || article.querySelector('.hbe-container')) return
+    changeScriptToMath(article)
+
+    if (!window.MathJax) {
+      window.MathJax = {
+        loader: {
+          load: [
+            // Four font extension packages (optional)
+            //- '[tex]/bbm',
+            //- '[tex]/bboldx',
+            //- '[tex]/dsfont',
+            '[tex]/mhchem',
+            'ui/lazy'
+          ],
+          paths: {
+            'mathjax-newcm': '[mathjax]/../@mathjax/mathjax-newcm-font',
+
+            //- // Four font extension packages (optional)
+            //- 'mathjax-bbm-extension': '[mathjax]/../@mathjax/mathjax-bbm-font-extension',
+            //- 'mathjax-bboldx-extension': '[mathjax]/../@mathjax/mathjax-bboldx-font-extension',
+            //- 'mathjax-dsfont-extension': '[mathjax]/../@mathjax/mathjax-dsfont-font-extension',
+            'mathjax-mhchem-extension': '[mathjax]/../@mathjax/mathjax-mhchem-font-extension'
+          }
+        },
+        output: {
+          font: 'mathjax-newcm',
+        },
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          tags: 'none',
+          packages: {
+            '[+]': [
+              'mhchem'
+            ]
+          }
+        },
+        chtml: {
+          scale: 1.1
+        },
+        options: {
+          lazyMargin: '200px',
+          enableMenu: true,
+          menuOptions: {
+            settings: {
+              enrich: false  // Turn off Braille and voice narration text automatic generation
+            }
+          },
+        }
+      }
+
+      const script = document.createElement('script')
+      script.src = 'https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.min.js'
+      script.id = 'MathJax-script'
+      script.async = true
+      document.head.appendChild(script)
+    } else {
+      MathJax.typesetClear()
+      MathJax.typesetPromise([ article ])
+    }
+  }
+
+  btf.addGlobalFn('encrypt', loadMathjax, 'mathjax')
+  if (window.pjax) loadMathjax()
+  else if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadMathjax)
+  else loadMathjax()
+})()</script><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const getGiscusTheme = theme => theme === 'dark' ? 'dark' : 'light'
+
+  const createScriptElement = config => {
+    const ele = document.createElement('script')
+    Object.entries(config).forEach(([key, value]) => {
+      ele.setAttribute(key, value)
+    })
+    return ele
+  }
+
+  const loadGiscus = (el = document, key) => {
+    const mappingConfig = isShuoshuo
+      ? { 'data-mapping': 'specific', 'data-term': key }
+      : { 'data-mapping': (option && option['data-mapping']) || 'pathname' }
+
+    const giscusConfig = {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'juruozsy/juruozsy.github.io',
+      'data-repo-id': 'R_kgDOUl5Nuw',
+      'data-category-id': 'DIC_kwDOUl5Nu84DGM8a',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true,
+      ...option,
+      ...mappingConfig
+    }
+
+    const scriptElement = createScriptElement(giscusConfig)
+
+    el.querySelector('#giscus-wrap').appendChild(scriptElement)
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGiscus = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const changeGiscusTheme = theme => {
+    const iframe = document.querySelector('#giscus-wrap iframe')
+    if (iframe) {
+      const message = {
+        giscus: {
+          setConfig: {
+            theme: getGiscusTheme(theme)
+          }
+        }
+      }
+      iframe.contentWindow.postMessage(message, 'https://giscus.app')
+    }
+  }
+
+  btf.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if (isShuoshuo) {
+    'Giscus' === 'Giscus'
+      ? window.shuoshuoComment = { loadComment: loadGiscus }
+      : window.loadOtherComment = loadGiscus
+    return
+  }
+
+  if ('Giscus' === 'Giscus' || !false) {
+    if (false) btf.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
+  } else {
+    window.loadOtherComment = loadGiscus
+  }
+})()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script><script>
+var __runMeting = function () {
+  if (window.aplayers) {
+    try {
+      window.aplayers.forEach(function (p) {
+        if (!p.options.fixed) p.destroy();
+      });
+    } catch (e) {}
+  }
+  if (typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length) {
+    loadMeting();
+  }
+};
+window.addEventListener('load', __runMeting);
+</script>
+<canvas class="fireworks" mobile="false"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = true;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

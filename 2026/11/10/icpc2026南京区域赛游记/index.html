@@ -1,0 +1,406 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>icpc2026南京区域赛游记 | 山重水复疑无路，柳暗花明又一村。</title><meta name="author" content="Zsy_2008"><meta name="copyright" content="Zsy_2008"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="Here&#39;s something encrypted, password is required to continue reading.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="icpc2026南京区域赛游记">
+<meta property="og:url" content="http://example.com/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/index.html">
+<meta property="og:site_name" content="山重水复疑无路，柳暗花明又一村。">
+<meta property="og:description" content="Here&#39;s something encrypted, password is required to continue reading.">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://example.com/img/avatar.jpg">
+<meta property="article:published_time" content="2026-11-10T03:02:27.000Z">
+<meta property="article:modified_time" content="2026-11-11T02:45:56.798Z">
+<meta property="article:author" content="Zsy_2008">
+<meta property="article:tag" content="acm比赛">
+<meta property="article:tag" content="游记">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://example.com/img/avatar.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "icpc2026南京区域赛游记",
+  "url": "http://example.com/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/",
+  "image": "http://example.com/img/avatar.jpg",
+  "datePublished": "2026-11-10T03:02:27.000Z",
+  "dateModified": "2026-11-11T02:45:56.798Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zsy_2008",
+      "url": "http://example.com"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="http://example.com/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.1.260810"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'icpc2026南京区域赛游记',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 目录</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我们</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/avatar.jpg" alt="Logo"><span class="site-name">山重水复疑无路，柳暗花明又一村。</span></a><a class="nav-page-title" href="/"><span class="site-name">icpc2026南京区域赛游记</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 目录</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友情链接</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于我们</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">icpc2026南京区域赛游记</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-10T03:02:27.000Z" title="发表于 2026-11-10 11:02:27">2026-11-10</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-11T02:45:56.798Z" title="更新于 2026-11-11 10:45:56">2026-11-11</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/">比赛总结</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/2026ICPC/">2026ICPC</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%AF%94%E8%B5%9B%E6%80%BB%E7%BB%93/2026ICPC/2026%E5%8D%97%E4%BA%AC%E7%AB%99/">2026南京站</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><div class="hbe hbe-container" id="hexo-blog-encrypt"
+     data-hbe-format="4"
+     data-wpm="Oh, this is an invalid password. Check and try again, please."
+     data-whm="Oh, this is an invalid password. Check and try again, please."
+     data-salt="f07e777799e21652fa525024f4a26e80eeeb7b4abd053727af6732b42dc078b7"
+     data-nonce="feecf73fd05a6f507d6e18f2"
+     data-kdf-iterations="250000"
+     data-auto-save="false">
+  <script id="hbeData" type="hbeData">
+    463dde464d38daef491e23f43c9370b33964ffc2a88cc06619b26e6ca237d55563f5504156be2063bdf0f6a643b124420ba8c03c219232dfe3ab97e113bd47bc0e2cbfe8d4c91d1a616e2023d6b116f8a88f6bfd6b11d424f5477b3b16f115dab894b16adca6a115dd9fc048ae9203b1be84727c9ea5bc34896f0bc26b151f90da1985a857b8825d667c38c2a36d05cbe4f19180f58abd40980daf46706cb2458b07c02c28e4d6b9cec49847d60e5ac94f0823eba149f683913118df8bc070f28dabe7d9e6dfa8edfb5611c43b2c58f2c6a3da91287761f39a867a0881cf71e40e3e4b624dcc7ceac25db0ba8e6ca4144de65912c7a62f3b0ee78d68b8a7ea7e19a2ee540c91128d1b170544ef687eca98737615f590c76a5e68a2a579abf988639a2dcf85cfde133e2fee3bead391741bcb1af636e00742e8329a2aabc1fa4145cae71413bc581db893c1db789c5111951bd9c83c72896f6421786deed18833d30716fa3e2d852c26288ee45697da42b9408890eea1135789a23e2056803f46913ec915293cff2604e891e906c7c15f778acbb5d4a08eb72faf02ce0882c830863bef305df8091874965756cf50520c98dec02177e78a76f81a1688fe68f9f69e6d69e8b61dab03ab5c393957c165e58ab4911226893ea830861f12d85b0c8c4b2e7c03e5667a5c68603808caa6ad30ff6d3e32ef130f03e635813712aed497f4756d415392e748d53cadcd04a77107f6200826e13e65629f44e2af0bd63687bdf9085bb27ac41bf870e2005967a0d89c37940f0875121a40968cc28399614676b2665c5109108f7ae998b3c17380d818ca7dca65cc0bf8e8ea7be82fef0c6c77043da457dddd53de5be1c72e89ba145b4e31ae79cc881b4fc3a44dc78791be00fd8231695f13e3d8aa71f96a12c36f7fafa11d83af8d2476afc7b84a231382c1ed32dc5332f96e55e0bb0be32fecaa850fa26d20292e257da051718ea4ef9a5ce695918090585ffc817bcc765dddc7fc34aabbfdeea4340671a692d5439e6f0e49fbef0cd7779195c71a729316d3eb6da1852a5e5633ec7f8ef61a96829ba2e53f57ed9763f29f4ca7b4fc32d14219bf874878e0240d8687592d5d8f94da12553a6b2a38db82197eb9a963c20fd635f47ade85a249e466520147bbaa38a7ae92ce33608601f37b56c6fc2bc7e9755e9197c711a8227ef53a6d5e139d3a8311c2c4df5fd77cf40e322e60c2bd585375167dccd50d46cb30152b16d79427a834efba15f236e3dcd05a4d064429292f22c3ec11c2281ff79f30d8fa1408652e7518c95077292b34b7575ec7c970e96b9de2aebd3897ea1ada5acf131f7722c15a120d9116fba86e94b0bc67ce1438b2c847fa09979e76b496d0f2ee12a960787c80a3417858841b4111fb62d0c1e1c8d30f8e9509f7c54730cb1e9056595dec1d6600e919294d1eeb62ad49a502536e8f5c6f32f0dbc0d98d7be66952bcb667082eb9fa0d12dd824ffc33681771f7381eedf6b89add7b9eb7ac04e580f76ab332e41124d217cbdaef0c54beb6cd02298444f62e27c05eae85b28ad6cd61541469b425c5588b053cec9b698dcd33b2e59fc93b25f1b0019e30a9791bc6ec2df47f06dff87ac3c81418b52f23e65b4430973bb035c15943244b37631d41b8f05e291c8dc365e176615cec8dd7acede12e54d56ff7ef62d3f56652fe9aa033a5c8edc509824ababa9c7bc0bfb04e6024b1cf79f7919a4f9f8a65f80246b70de44177cb20f990d846eca26dedba644a0e56ff31f4a826a14b479fde40387efb82fbfafcd98f520c283a0a6fc628a1173a97457e1356f37744ee72ee2c9a655aa4829ccfd19f47ebec49ca1bc2b920f5cce09ba272d9e8a5ced1a0205ab029c4c9cb34dbce33e76dcbe631554e86252120cfc3f4add2388521379271763f2a486f9c14c962453d7e39ba8a5e2cb6d9c9438fb297e5bcd45099e3dabb3011bdf4439a7ecd5f52c09b8225fc951460bd804fa8902ee447b27f831a406b323f47148da564aaa98962224919adfd7fdd76bdcb4295dd8ddd17aac6289a5e6be5bc06f5a317bcc365b2cd00b4e625d504c8c2ec514349964c7b1f7e19440b0bbb592225781ca4510cd39f7104f689a8c9b38d8f9b7968dbfb9195baae5040a3a3d9c51bd1b64991fb451e08ebaf10100c4490d7ab3f7359a14acd242987f275db65833e6176a932502bb00e370b6ef5ee8491cae8436089fe90d6b88ce18e2e428790d8e4c9f839956c9a074b79404fcb9a9c725cad4e9e22b01e3d3b6f11212b6cc22999cd3c73c8313f5b4fb5b4748660281a12f1ef7d33fe88ab1bd965318612e65f6dbd96e084d439f8881f5de9c5ee4c3f975ba56fb3eb23daede081def368f4ce21be94f296edce116956dda43609d6f905674988d0af7890c593559391659c853d1d6c5ee91d31a06fd9b3dbcc939e36cf544b7edd28c62c9efd48d841724b0344f02e4b8658ef8fd25a2c3eb280b9c4cb085c1fe625a179e813de87fb580e1f3c366e7902d5ee5573cdcaf03bcdcc81bdc16bd91496cba2a7aeeba248a397d0a50b317ea0ccf3a75c236ea67d8a16af5f22e6998854b9cf415e83e3c5058f705a3b5a37ef94806ba83c519b4dd33d9ce0974f775859070988b0d63225cd5832290d59599afe9b3078da10efe562f07d2467d566f5690a918e5cb4de71f33005c4d82490d863a9527f457c0011780c6e15f67f50adf7a20c8d9f5f3a826c4f88b4fc4dc501598099682bd0b0aaf6d31b3801650e98d106638c0d290cae63e7b78386b79cfecdb69df952609b38daf8877ea1ea42d993aa086bf02a6eafab2c6683d25457ba76b527e38ba934acaea59dd6037cee22a894eed6880eae1a29f3de09742e9805395522379d93db6e3ff1f3f60f016190d86f38582f6ee9b35c85998b778af7736a7a57186080a19d71cb08eb8c5a143a5893d31fc938505e743a176ea5c95734e62487aaf669f59804a54123c5b236e4ead998e1d907356915efbbd8b5020d253f687103d61e42cf1356d6a778d91cbaa4db30850bfeb5f78eb26c85ce084666863968e99a4e5bc2fb68aa5092b188cb5f77ec0037e09954bedeb7b3ca5f8f596b02cab1e9487bffd4e8ba2f37be63928bbd0ee44d1f70b2d21285a57653458fdc626bb5f9f3e55c5fd89d4a1a54041a49716494add058f7bebaa9a43d293940b2513f7015a45da193512d6a410d5318190dc8c514fa0733067800ccb2a3754ad38de4855fd5d440bb9023b25c48cb3a60f4a42540aa36dd1c9e5fd0d60f28246698bc877aa661bff602b5e958e85ece683c6de1e9fa1a2a67c3232078e8c5a0c1e28d0167cf6abe8851479ec3717424e41952b9a3f36436d74f4ea9f03f0aef241a9c9f07720f9cce0d6bf5923df5670bff7f0936bedf980fd67929b04f629bf746dc021de323de32094297ead328283e89ad6883175163514d17efd09ef903839eb4e8475c7332b5c1edf1c3e1d29da26e31e6517ac0026a4106a95cf74b054fa2092cdc6cd5afe73cd0bb8520a88f2b81142d8a19992fd2b22372679e926faa5c23100d31634091e028807c88d8e68669df0244d9ff690ae8e7b231bd2b68d3e3942c71d31af80925bdd069bae795acc027d9bbfa8da6c0cfba5d1d45b69b2ad2fc828bf8c1feae609a61aa1683ae03e03a757938b385384231d955b0a754247f86c27dd26414cd3cba07571c333a6a23eb0001edd6c78b15905a12f02227ca6df1d58c5e70157484d35260e2a5d22427b93c295021625210ee299686f133d61e0883c26d1c6bd818a410eaf900e0b67d52d27ba78ce60ab2399a54392ea9a9b4654838483ae4efcf73b899a768127f7e6269e5e2d51ad998e7b048c8c6e46a6c9f86b526db9f98377ce42b07c6bf0ffdb3362f941c66be5ff86d283cbce525210e5a307190dfcf68c49e31677941245493d1b59738e867603082e7fed5dd41fd59c5a4065bb4ffc5cda1475aef0ad2f509d871ad67d47e74da1e7cc416eee884d903f396a9b7417b342ce4e9668041b1a4ec73819d879a1b1ad8b487ce8c135eb80fa78d8844ec94c6e5bdc5fa0b05fd9d8134112c47f6d672a6107f6abd6cbc11afd0da57c34fdd6b7f53cb16fd5f965e265f534e30599e544af0a51488bf3d8ebb33032725a7b5cb0984f882f26dc520121c4c66a0ab4eb328c095407e0107c46a4cf8f63e64955ee1a527320bde6d8b5f7d8c32097ec0a6eabd23a0cfc63a05e6503a82c9d7c90b1ce71c2620ecd109bf4f5cfb5c83f53981960bb33336318c0a5f67a703c51509a651e2f25eaa22fca6f31ccbf9eeec3279ff667501d4c9b1ee2ae963e454fd918a6e785facadbbada2eaa8aba567f3e775ce91b8383e9e2f61570015c8cc3e88e56015c440c8efe7cbc6238d869fe281ca47ad177f925030ac63e48bba9194620a9dae4c06ec9442d4f42813890b92ca3a176f2197a509d887749e519cc1d5bc469d8792d22895b7db0f8e661dd732b3b323117e74eb3c19c81cb3c5b2813a106b1e3832fa0ba1af8afd86260cdf567312b44418d18aa55b9427accb00b29800ec227c67a9eefbbbbe2db07adcea0573f5f6e8e855cfa2d7cee823aa01aa806db8170321fac3a460e917cd805be2ee03970d723523fc54d3bb181357efcf1b69850008ed7eceecf6ebcda19fa8fc6103ec2f62dd1378a415b888f456e24e0ead6bd2ad2d22815b5ce62b43bc3e16f8c272e9f4b12f629815d2e80fc2c6e624949cead88849852bab1abe7a5769f38016fb095f9aed05b95507c45bf6ad5d11b9481570432fd180d627e661f07e26836bafdd7fb805b911ed126d914e8240e638d435237d10ee224ea0004018bdf59c710b870d49862891f9e8bcffea27d790a5f986f1674447417cd19cbcaae391d106d8af0a19c4fe5073e77d8f04c559f81279e528f607812f177e54d9d87061b903893990a291ce5f23b0eb5a0a6d4eb1830f67473478597e47baf0137abd699489a39414c63504cf792379fb3547e6dc13084b2bcbeb45353bf317595313b87fa0a1ae0f7d817a9af31a838778369133854f66b24847aa2e8ac214d1b8d7342615b1aaf2e5fcdbba9791dd064708a46bc3c6aafd3ea7437c93cbcc45314a9d747324d66e168c9cfd74d03839f5f5a2c69c6844c788118115c19be68167f1bb50c5a9c5de6fd9cba8f5f9b6ea30536523b4d1fb063c5147025caa94f77a21bf65599f27faad6474dba85029175ffd52e1976d724cb2515899858520874242166887b9fcb0333b3b377fa544dfdb280b0f11ea6d378fa22e99b79db854ab6d86c6d835a94a7c27a99dce362a959844a42323bd9479be6be1d55f9f4a74f1b76bf9c6438e68f6ecadd8950b0cce8af63651c6249af475c7950f5525e9b68d2f52fcfdf0b67faa503ee73529fd49a62b1b7b3784033663c300da9a8fb81deec988ad580076ab8a94d48b47d7887eff125921b417c6a1b65f86c4617d59b7c8965e019e9c12d6fff23c5a7c84987357375fdc5c3f49fb0246ea442916ebd27b08debe82891aed42ad13142a71fe6a292dd38c1f32b7c6600a42c259b5915159087cbe1de71c011e680a018f017c6a6076967727aebaacca37e7b555480342a15ada3dfa5c11d7d602cf1681c1fb29755ebf5132734b8c1be7ac340651d6b2d380e52fc245acb5fa8d916e5e2d853f9f5e2abc974f80af68db0eea53c8e1850b52b6904dff9afb0b3b140a15ae2dbad331427cc7f00019138563b6995efde7f8e1692551f8aaf6b94776438f2ec5c59d240ef49ee29c2928670b8d3452d4085e31b9609aa893e86d35755908ad53ce296d24640ae611476e361220b1cda1090eb2b8c22628c7145609ba5d03f8cc7e9d06ee510164a70d6dd389ca841e8ad86f8f3155ff118c20b4f03511bde5887574946c3e8939e77cd8cd2f02200683a0682ba5d01fcf8de6b1f6f6dddb24c887174c77c081c245de5962075e44a7363bfc24c9d02cb0c2a2da043131782d238954815e7cc82ecc7490fcafff1c597d879319fd9b7c4d6a417dd3a97d71ade7fe25845ad2158ff8d32aa9cc3a570561030c6317f5c04813f9304baa6cd29df861e45b630e0d97df548713bb5d8da94f6a44e4748bfc1289b5364d76f3c2f430086d553dd16a92356c5dda40b39fe465844a965fbea45262bf7f7a26472d836012fa7e6f6c2fdd49aa66f30bda1dcc342e5a2beef9b304c0d1ec1191d0e03866cd698f59b0bdd4d882f6a9696fbf7b9b845edaf26f37bad467110bfab812bd2bb33975715c0ccf7e89e161ebef932407aeb95f4f14e5e8677c382b015eb794a60b96e975f766aca22950fb973cea72c22fb68c1996b2b9b29d8085b51723efc5923f8ea9d863aecfced07ccad27a003fcd02c355a5fe3ab7efed5ca51adc1c978303f2fb03f52b67dd133256ab67ed0e3af81fa1e729befa26ef7958ceb3169f89358f92a2e661c670c1fc9d1403b573cd5274e374d3171a4252c9da73e2a2ca6e1924ac3d09e4870aef8cbfde420e546d8980d3bc50bc8e26fbf1627ab7a5243dfa8bff6bdb13dcf6387400a4f75f8c8dafe1019c82b2f51b547688f99ac3f0f9c6c9dea08c97c518b23889508c0496a3be01db9e86514eff3d316df04be0f9b0a702e4990cc3711ccb3c186d7ccb9ce21f6788e8da6d128fabf1e6f224ee6da1249ea39aeffccc2c6303d6c2a2fccf5f0c58677be327186be6f6068e372288e6c52ac4b4e08a7f1c15735be17aadd5421fe9e70b1c60d955859d467964d5c67ea958bde42fed0107b1bbc615fbc3b09d5e6b3d1032e6536098e90d0da240e9ca32c12769a2bdc1d2683b1244f00b62cd2f872ebb50cca6ba22728f4168ce34153556e03f556d2a1960a16ca37b3c6b455a95f7911637b9d556eb361be7cd91ca68010d53302304a184a39642817a9f90982d9093651dbb68d74487c9e6d7882951166cb028aede026ff1946ca42400c99e9371a4d1f8bb3e6927717a163232e94584255c6845c78fb86c2b2d9abbeb95c0f9aac91c04f951cefc8de5a7afea684ea79c377667cd5d93ca47301669f8edbef53af3c6045e72883d7a440cf1378b6a95d610ff10c46dfe876a0a81ad6d936e06c4cef8976dceaa1ddecf60e9d7d976af107755c1ee810ffa14be8290330fa82038609c7db26a6d7fda7c6d6f46dbe133e137bdd12794942fa23b6bdf1afa66b8595d4d6ba8508c12063c41f3bdfb29b8dbdb7858be71c3ddb1ee46e7862a1d89e8ec73eb890c1abb0ba3f5fd0ac8656fe46ae43e6b6cca85efbb3d94af22cab22de94ba9a576bb5079fe91a3aa66ed64f67860e0d827804fd3e166bca6e068c95d2b4414700d2f5e4771eb8922e6bc8006603561834347b57e5cc417d93320ec0630b6760e8c260bd537d72d0687b7669fbb9daac8c5d309e9674d6ce3f2230355f138df375d85a3118d270902e86f4423e750fd45d565f9ef9acb5c44cc9d186eb51179d18ff348da13a2c2b0d1f9928848626dc5f3b9c079e7c2c03056d0859ef43fe6fd5cdf938b528059085a0de8fdd0cc3f451910f096bff4fd2dc4fb2127e49816b8dbe31a10d56df9d8c940071eef7e1204ee31fc8a2ac2c9a033a1b88b388e2ea358d5f3fcd7d7706fc4cc5bf43cb7f2f5a495266d29c031b88db5a26fe080cec9fdf2c3ab4e45090bf932de61671b65d48fbf61723345757af61ec6faa88f81836b3809a33db5da1f180f9ebd3f5b8fb44c617726e7eaf13ce407b987aba527317b232b7c45f423db50e7c41b448883359365b2f43b5f7c108be337a6c34a32db53a129fbf9ce88cda6c20c56ca1e3ba090da60e6594607aa2af6ecaa4e6ebc8c428fb88b1c53c239fe0eb808569504818ff65b61df5c5a5a99154991c1fc82c5c41fbd1a855887cded4be29bdc9113b04591172f72116d7ba71244508f98cce8cda6d83f7b123c2574fcc3a306bff96a70f75bdae19ab115f39b72cc3be986ea02d82854dc6bdd85da0ed91e06d22b808b7a911763a3c7d4ac64c77517c4eee4fdd196d63904a7d7d8b2de557d4a4ba060755c64abf57cff2a1633d8464216c8dc680930764959464baa7a8536c281cbd1d7b30a4c38761d6d8f2c1774c2f4caee3ef5689b0e72fe9e2260a3d1e36be33c44a49ffb7a323c7ac254cf23e89e14b4aab6c23d5cdca521a08788466e24631513db308010d24dc1feb96d0ea42e52dbec6d4cf5ed506a6dff10bb5999bcfbf64a1c39058cdd41850e263c75ca6c39e1147e66a16b177d7e29c9ebc5238eb38818fe698fce55a03a45ef13b4b1f3eb7d0639f55a728c7b137ba3252c4476a1789dc8315029e0dc7a5287917232ef00bb4e3249ee1298966ad541951fca744a4385af6c03d7903f5a027a7af6341d4c7a5d5189e17ece7a9f5946e449d7ca5b5066bd448805950485f02d2d3f45dfadec75d70412aa18e90d8ade3e23b5219196d3d72cc49128515b7d54ff9b4046407db0db79afbac93963291aea5399c645be19627bc8f82d479f6d084e3ddf4c233d249d376d7eede6765a78f8fb2b55eba5366412f732374bef7304cfb9cae39cb006633af282301dafca9f27cc7cb1c9c41cbfa20caf3a5c6f093b8cfa5fc4d1ce0c585c2c677cfbd0da6ac0c83f95ab1279f2e2ba90692c59affe1d79db3a54aaff906fd39ecbd2c617c0c917739a6070259d4434ab971f2a852b372d5042768422be0d58d7ae2f2facc72f4e28a63d44f384beb03cf38160bccc2674e3e6a79538a43c9edf2de8a7398451d570ba2cc5d32f6caaefff2b1d1af1f9946ed357d8d573b015152923bb23255a728a77c3b3d6e4a6ea4b5d30285a0e91002401700db7c19cca4efa26d2754a2e6f276d958e49577c4330902633864afcbcb397af78cc52363b7c03a52bb845ca5fd3465ca0628a6225b27ccdf7288adca5ee7be8cb8165c8d5ee828c1ebf341fc58f91ea00c423ae56d443850c0e18113ec6b488f9a2613eec97ea7299e0fbfa0336c6372f1344e49163b20e642178d9be60807922b8204b60d3443a74f9fee1207c117191f29ea28ffdc579e46f9cb30cef3a639c93ab9abc54730f79b17d26b5f3b529d64ddc2397afb1cf259998842360e9e5fc9612fd08a88902927f7e5225b1234bd1e70b80e07a217cbccf6db7522d94ee0318dbdb19fabce2c0f5c4a294c7a23ac7d99c0f78160f82551d91ca59859c9ca016d6c7163feeb032745ff9951e750ab9285e2319401649064cdd0b61ce20892f5192456098c18d11836e806888644a8a50a0a029c5e97d4ed34ae6529c79647959c6a71d25ef43b661ca8e83ee8b925914e95470d9691986e01883dcd98f87fb6b7f6fa3b0eab56a99884e9db750516200ea3ccd9d8aaf191ea8910c0660dcc799c1436ef023d4dcca121494e04a82504bd7be8f5772d1e92f11b90390bca51080479b9b8307aeb02af293a15e708b51bb1d5c13e1ff704fcfac46de357d690218e53d111b1428e48dc3d6c84f67fbcc2d45c11f9471768423126025b6022a62a67d4feecbea3e860a1e239a3412f88fca78e9257b044a8f46f0a410d6f610f8919dd675b39795b7d00ace650e4714ad28b44899f65e1e6893b30452748a9e02c186c21a706baf1e93da66e7e44163006131793b4df548474cdeabbf16b73358b45542eece16993426e0c3d90d0c0e7e66d922a792b24f3e39bbf05430228f0965117da5efc7280fb5d2552781ba0cb2e2c4a884ec2a9dc2b63d494b31db38b297b01d58ff6d076a3cccfd9b645744b026a3723978ff82476eec06d35f17e649585727152256f353f157b1926014ede559818d7edf0406369ddc692d0c539516be468dcc83a8eb513efa53d1407a1818491b8272ce5a4462f93c5b7580e703379c07a78bffebda9d2358510220dd24ac57a4448bd844169b35d18bc0a06e453800921aead51582cda13ec22e05d2595581e4bc312699f9abc9ae0322fff394fbf88d30c76953fb8ade8e8031200612c5108839c46580f11d13130d591fa51cb50f8cc15d5fb147d2574020d307e8d1f65e6a5a96719403a025834ddbe7d5df77edecdef72661310d8b5b4b50f6c8d6e385fbafea02bc24e4ae7d734574cf9439d3a29d44240120abd8573d54ff7790be448d80c241417cdcf84ec499828f0cc0700ee9929349d375f168fc7b3a150b710af1c0fb3a9545d6a9f0e03bd4ba6857c8c78031b03851dd7a8df299bda4c34567195508f7ac46d01f76529588de5b4be4cbdea24bec137c930443cca207db25481716ea8e24a45e7101f1b4c838b430288cca0ad5726fd8e1a75bfc21280221a08d377c5eb410ab106e16624ddc91a99f573a7e212cc3d1a5bd8ed6c55fc76e9744c9ec1a3af7db1d22d6fcc5d352e9d8880c16a93264b472fbc786fbfdd80038acf22cc992c19b7bb3bbc2732acbf024790c0fc17eefb053bc18ffe6f4b6ceae0ee561288f0640a7bd94631a1fbfca49d16ad4f33f40140f78600a7948f47d21ad164815e05415b4ec53933150315434070500acea1003a04ca99ff16c59a90f6d89d7865efb1abd6c4725e7f0b2d97974435dfd91506f4534f5cd465a1b38b0358d04ac566872e5f1f6ef09b42150268080eee7510b925e46f683ff312a510334af5deebf1539fc91d307c12ff42d3d86de0e96dcca5693b3a565cb06009e5c0d0d96192cc308e741c84163d300166bd0ad94a6642e8f66c03e58ff6d2fa639e5925277f99013ff0d45e7b77e9c85ad58ed4aec79a19ec16c87852f80acd8b39581c129e45257ecf177f20e5ccd350ed03a76517e657fe4bcc8e834799e5b67a2d1c5e86740a0b18a9e3e6a425ab712c1ecb5d659aff26a7450a6f56d94de64e661c2695af486759aed71551c996962ff3a321479d745d59662d058b030302508425688e243c5e623cb9559f9a675777128f2b859deff731c2cb2b376cfa2908d589478838a90411dc4fe1d8bd54e594e9df2f435f1b7751d9815a90cce5ed2ec96d952a7588bb5baf606b5e495150fad896db170a04946c6bef9bc9b1c652b3bd7a9990022b3db8b5f63a8ef8e4098e6b5d3eb7b7278d35968517ed84183475f8a991c9ac178696eff7efc92a3ff4810f90e0679a8b3ca990c0a290123ead8bb314d2c7ba8ba53471b90da5e378aee17c4781ddf84dd1dce5eebc7cd10f46a6c6d3a09ca924152cecc8f7dd02827e7052f0bdf9ab989520513c6a40775f7e8cee16e4a6064408a458694bf6c3e26df563a2693d8145b492a5a8d84d6f5e14667c89ba42aa0210eb71df7134f005324fcc56a221180eada979fbc506e11a55c360f860e812bf24f899b62ab36ee7f78188acd5ed21bbd9f43d791c452650af02e660b62ee9ceb6defc22da0456ff93b623344d374095975167e783d03f827c354db16adc769762e8bed0da6de4178e3560a82c88035cccd5db60ad6ae58e047c1d4528730cb293d965f4c057035c890ca4485c46e60858574bd4048d2022144c39c95c17a01501968ddd75d5eec97ade16bf38fe384f31e2bc5c90d63912e470295e8b736a49076b68e893012150549a590bd00a164fe7c433aef31e5f1e2ecc4fc9b04032753123b743f79574050d89841d859e6894106ba69b9350d18d83f63c0f51f7487d7865a7ab871cb46d6f222e6d6bbb75a9621e1fab819ced9a7e06eab1cc2da14e22f434bcb8aa3bb467bf7bc69c5c31a3d4bb0c1e553939c0c7bafd94eb019d8c82e78ac2a09dde49172d9d7ec7f28be8db97e6cbc89b59a9f5a58a08b0c0b89f224667992eb4dbb997f1c2ad322058dc7d736006ca6d5fc856e96715015fd38aaea5f0e9f86b4260a1ba77e361c9be3b03982e4c53d7a5c3e6bbc757249567f92a8359db452af7a8fcd175a8e56df5c3b66419f84849ddb50876aafcdc86657e39e2d714b2d85ef3673034eb2f074dc06496342f57d423226761357a6ef9206da7ee6ca2b7b864fc8d1a5f4284935593018a615ae0b67b2eceb9c05d40cab78e3b2b097c2ebc1aff89eae8ed79f4da0d800ada71fe72f0cd93460430eda560ca1243e876276c9bc1a499d26fcd8a7b290595412836d62bdd1a224fba525b43b4dcfcdb9e22a085cc8251f7724cacc1fae4dd18534f16f88c066ceb1e96e9d2afa271542c96582b4ac49a92193fb77072a63984cfcf120b6ac07a60844bed07cd15e0621471269ea634277f921b13160e36390c4435d4e96920f55cec79713b79eaa947a90933b2bcdbd57684cd4d55fd8f2cdbd36ea659151e2d1ad325fc48deaf56370ab7cd5561141f5ea1191aca6798d331b9239cf315b925d3d300a1fa64146bbb1bb8e4fca50d96f3a8902ba8acec84e8ee270c654111215aafc5e69eb8658c73d06134a549266102c115abb68dd5f90df39e833b9cb46d94ac10da0cd3dc6bcafd53be31c8df9eb13615e9d367db2590ec65405b1fda748cdd540202eaec3da27138511b00bbecead866c18f1fad21a9c2f212515f6058d8096210e0a80af1a2c2f33101eb46a6c8500d8748cf444964d4488fbf137fc163bc26e1ca8fb469458a4929819778836a2eb0064748f75e779fa78b636e6850cb663e418f60fd084de6c16881d5f5651f94eff777c3d23d50432b449a17f63a4ab858721a65eff43699f0fa1d3e0ca0e1b380ae776e2c84f21dc6b08b57bf8a5b45f3db38f6087bdbb72557fcbaf6ef7a4a6062bee35cfb55cb9ddf88720311b3fbcf665662d6541cbaa9d40bbe8c4d4b4e72c8de274cbf189ec451f4712aef453544026b30cd95537e5be960ab28da63eec5c207dfd19864b4502542f2009b858125193899cca2a5db537a90815b2d607325c07e056095a77813d19b3a5471e7d17353a1a27e314e061558935c99b0e700aee420cc2adb0bed56d2021f7f0ec11dc5314d2041c7ab2cd493368e1071353883bc12f9c246408b83aa32529b09a3e8eab928f3dcb2c7fb8e204b904dd25d231149fbad1afa3c3b865ebff543ee179bcae0567ede64b1140e4750838699a1b6d4a488c1174044e1f375b77f344e31ef6ffd8017991f5fe067694f583dc1f78f4fe509d165e295a062388a339721a133eefe92a47bdc8dc7f5613c3b1da52a29dc9bf4e8d0b17951051e66fffd6c79f891a4e5ef28bac4f4d94e02214cd6c9038e20ab832752893042c0ae4ec985cbaa51aec31d309162917121326caf794ed1dfe58e4313eb2f6ca78cee3d56a9156fee49c8922acf5757ea5909e0a09add176c392544da34df1370c6bc9be19c565239a0b55042389431ec28037163694042889159862c251e20b3b3a1223ef9b2cd09ffb11c85bf45c318ffdeeec3e34cb72d45e40dee0c32ac6b365f13b0a79f8c5d94b501c69e816b6bfef6d3f4692773a54064c736bcb24b3d34eb63478bbdf52c04644c94b469d122dbe404fd79b7a903e080d800b3c5bedc3392a808cef66ed1e438bafde2bbad26ef35b982d905648ef81effa58f27bd7e872a5109cbec3e234388d8456b6039a07882d238fc20457f1e5a1df9f2777752dbd8d5c54b0fa08c6ff0dac50b03eb43230374a4ed1238f1609140964c5910c431d66fa503824d01595908c5ed73cf21e791ec43a5b0e5e546bbb4d2b7a30d6b1e83d2de5b59268dd1170b926cc02e567050bc1cdb8e64962cab60d133cdb7282537f07ebe05e6de94c7965d339284c8f651354a94298d696ceafcda3aff675556b96b80fdb89d1b1674aa067b3e457ba58ceda0f2a924a4467cce07ab349a6210bbf56e2a4625107c7bb78c603920436dc0fc6a21a8ee367d8e5a534975d579d9f5b3b411251f711b3ac79b0105a778b4b39f145238c3de16d9b05b9dff59c3f378c71bef49ba72db89d4ff822f7b65ad71b867e009d0ad9dce265d07f304570869f765c9f2ac02ed42fca8ba9e788bada6abc1f4a2d652e5cc888c92d7284b9a5d7e7ba728c230d7ca66874cb25eea4a572f7c793f032269350f19781fdef2b3ae19600bd053fca41e9049b5dcd008018996048f2cc2bad3e72f3c8a5d7642159d8e20c2715746aa3b9bd1783d46ceb15bb2c382ba9747308c2710c99566013c283c1d501e50fb6ddb9af582a126a201cdafce2ef549f1e06ec6c09ba3717f193e51f89f1b97cd82f1aec68f36acea75543b18194231e589a6a1a677a8a640ade4c06d08e88d9c3b0fbed32b61e7ff3ea8ac1778cf8ffa99b2902e051404c0dc951141e0b75ab23a1484f57c9ff72f7a23f942add03177e21fe2c5a4691578e24944ad51d48b2026ac0ac6541fed5df5c0475d1f46d2ac259353df4a286be1297410f5bf38a9fa5e36def3274ddf8a0810a9b26b0f117cd935d9064d223d652115a4ef7c05c7ad512470b7b1db749bd36a424f5b0b0d3a5935061d458bd32cbd3f1f762ea18f4a1ad02ccdc5a3d7174c532e1b3d1b9114a6511f5bb37ceba87055d9e423db191b2fa712caba1323c902efef2e16b5796a97d1bdbbcf0c78a911b8e3edaf3d10cfe61a264576ef8cf4c6d6621b4b25a1920438832797715ee08f2cac081cadbbfd842b65a1701d329823f1c60d42ade5c8c6d8d72ea751267eb94815d7ec9aabf7b65cfba7b6b2df3fbb3ea09c22d539440a71f69561b5085141ca7790879fa9afa52158b21634e2d11958abfe3b27e07561679b7756f8dc9c78a1b2d8fd1ba3c6e7eb149ccb52714281b850f6dba6d3398a63dbf8d324d92c18b06538e1ea0b895b30cca9ada5f309761fd3f486f958948bc128223a2dcc62a40eb46817e8194dd5dfcf6b6b743f79040f99dd6f79ecf09d74a7fb8b15195536ba2bd6206f53e6352ed69664d12014626eb92e8734bcc8c48127d577ad2eb7c81984007e8c169898cb2bfca74f4e26f28b4500d400d015994d27dd4273a92e9f2f7ed26c05456554c5ffe1a386d88bddef37512e2b4a01e6e48261fbad362c06ef1d59eb2fe47ae0e9d7ea86d6a60b2507d3ca15f719d50d31799135a19fc33f588680942cdb196b40dd04e4cdb5b702a75d99949ffdabf3541bb631d50eb74e1a16f124df8cf8f016706511da2530b67c82c713dbc3207f3e872477da61be1396279086852d32adde7d0776c6ea59cc77755ef470eaf4d2957d0763bc2d8d1c0144e71e24f1b94bc59803300f4932fad2a03a472fa23d9ee2baebd45ae5d2a0a97ce0b560ac29bd3bf3ecc4c809a45dbd030a1438d8c2cee11c21662c12a86af6eafffba59311dafd5452f28018768df1c56e952888f518374cd9be9b8c5489ba389ffb64285e83b3cbaf45bf8bd8f9e7f
+  </script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">
+      <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>
+      </label>
+    </div>
+      <button class="hbe hbe-button" type="submit">Decrypt</button>
+      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.51dd9f3b98.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css"></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="http://example.com">Zsy_2008</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="http://example.com/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/">http://example.com/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="http://example.com" target="_blank">山重水复疑无路，柳暗花明又一村。</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/acm%E6%AF%94%E8%B5%9B/">acm比赛</a><a class="post-meta__tags" href="/tags/%E6%B8%B8%E8%AE%B0/">游记</a></div><div class="post-share"><div class="social-share" data-image="/img/avatar.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width no-desc" href="/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" title="26年十一模拟赛总结"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">26年十一模拟赛总结</div></div></div></a></nav><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Zsy_2008</div><div class="author-info-description">不能逃避，这是你自己选择的命运。</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">8</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/juruozsy" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a><a class="social-icon" href="/3825113609@qq.com" target="_blank" title="QQEmail"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a><a class="social-icon" href="https://www.luogu.com.cn/user/132005" target="_blank" title="洛谷"><i class="custom_luogu" style="color: #5B8C00;"></i></a><a class="social-icon" href="https://codeforces.com/profile/zsy_2008" target="_blank" title="Codeforces"><i class="custom_codeforces" style="color: #1F8ACB;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content toc-div-class" style="display:none"><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#ICPC-2026-%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0"><span class="toc-number">1.</span> <span class="toc-text">ICPC 2026 南京区域赛游记</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A0-%E8%B5%9B%E5%89%8D%E5%B0%8F%E8%AE%B0"><span class="toc-number">1.1.</span> <span class="toc-text">Ⅰ 赛前小记</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A1-%E5%87%BA%E5%8F%91%E4%B8%8E%E6%8A%B5%E8%BE%BE"><span class="toc-number">1.2.</span> <span class="toc-text">Ⅱ 出发与抵达</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A2-%E7%83%AD%E8%BA%AB%E8%B5%9B"><span class="toc-number">1.3.</span> <span class="toc-text">Ⅲ 热身赛</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#B"><span class="toc-number">1.3.1.</span> <span class="toc-text">B</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%A2%98%E5%B9%B2"><span class="toc-number">1.3.1.1.</span> <span class="toc-text">题干</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%88%86%E6%9E%90"><span class="toc-number">1.3.1.2.</span> <span class="toc-text">分析</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%B5%9B%E5%9C%BA%E4%B8%8A%E7%9A%84%E7%9C%9F%E5%AE%9E%E6%83%85%E5%86%B5"><span class="toc-number">1.3.1.3.</span> <span class="toc-text">赛场上的真实情况</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A3-%E6%AD%A3%E8%B5%9B"><span class="toc-number">1.4.</span> <span class="toc-text">Ⅳ 正赛</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#C-Sandpile-Again"><span class="toc-number">1.4.1.</span> <span class="toc-text">C Sandpile Again</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%A2%98%E5%B9%B2-1"><span class="toc-number">1.4.1.1.</span> <span class="toc-text">题干</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%88%86%E6%9E%90-1"><span class="toc-number">1.4.1.2.</span> <span class="toc-text">分析</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#K-Bowling"><span class="toc-number">1.4.2.</span> <span class="toc-text">K Bowling</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#F-Dice-Game"><span class="toc-number">1.4.3.</span> <span class="toc-text">F Dice Game</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A4-%E8%B5%9B%E5%90%8E"><span class="toc-number">1.5.</span> <span class="toc-text">Ⅴ 赛后</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%85%A5-%E5%A4%8D%E7%9B%98%E4%B8%8E%E6%94%B6%E8%8E%B7"><span class="toc-number">1.6.</span> <span class="toc-text">Ⅵ 复盘与收获</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%80%BB%E7%BB%93"><span class="toc-number">1.7.</span> <span class="toc-text">总结</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/10/icpc2026%E5%8D%97%E4%BA%AC%E5%8C%BA%E5%9F%9F%E8%B5%9B%E6%B8%B8%E8%AE%B0/" title="icpc2026南京区域赛游记">icpc2026南京区域赛游记</a><time datetime="2026-11-10T03:02:27.000Z" title="发表于 2026-11-10 11:02:27">2026-11-10</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/10/02/26%E5%B9%B4%E5%8D%81%E4%B8%80%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" title="26年十一模拟赛总结">26年十一模拟赛总结</a><time datetime="2026-10-02T14:22:08.000Z" title="发表于 2026-10-02 22:22:08">2026-10-02</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/30/%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86%E5%92%8C%E6%AC%A7%E6%8B%89%E5%AE%9A%E7%90%86/" title="算法学习笔记 4.费马小定理和欧拉定理">算法学习笔记 4.费马小定理和欧拉定理</a><time datetime="2026-09-30T03:38:51.000Z" title="发表于 2026-09-30 11:38:51">2026-09-30</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/27/%E7%AE%97%E6%B3%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-%E4%BD%8D%E6%93%8D%E4%BD%9C/" title="算法学习笔记 3.位操作">算法学习笔记 3.位操作</a><time datetime="2026-09-27T12:24:46.000Z" title="发表于 2026-09-27 20:24:46">2026-09-27</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/09/26/hello-world/" title="Hello World">Hello World</a><time datetime="2026-09-26T10:37:58.822Z" title="发表于 2026-09-26 18:37:58">2026-09-26</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By Zsy_2008</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.1.260810</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.1.260810"></script><script src="/js/main.js?v=5.7.1.260810"></script><div class="js-pjax"><script>(() => {
+  const changeScriptToMath = article => {
+    article.querySelectorAll('script[type^="math/tex"]').forEach(el => {
+      const display = /mode=display/.test(el.type)
+      const node = document.createElement(display ? 'div' : 'span')
+      node.textContent = display
+        ? `$$${el.textContent}$$`
+        : `$${el.textContent}$`
+      el.parentNode.replaceChild(node, el)
+    })
+  }
+
+  const loadMathjax = () => {
+    const article = document.getElementById('article-container')
+    if (!article || article.querySelector('.hbe-container')) return
+    changeScriptToMath(article)
+
+    if (!window.MathJax) {
+      window.MathJax = {
+        loader: {
+          load: [
+            // Four font extension packages (optional)
+            //- '[tex]/bbm',
+            //- '[tex]/bboldx',
+            //- '[tex]/dsfont',
+            '[tex]/mhchem',
+            'ui/lazy'
+          ],
+          paths: {
+            'mathjax-newcm': '[mathjax]/../@mathjax/mathjax-newcm-font',
+
+            //- // Four font extension packages (optional)
+            //- 'mathjax-bbm-extension': '[mathjax]/../@mathjax/mathjax-bbm-font-extension',
+            //- 'mathjax-bboldx-extension': '[mathjax]/../@mathjax/mathjax-bboldx-font-extension',
+            //- 'mathjax-dsfont-extension': '[mathjax]/../@mathjax/mathjax-dsfont-font-extension',
+            'mathjax-mhchem-extension': '[mathjax]/../@mathjax/mathjax-mhchem-font-extension'
+          }
+        },
+        output: {
+          font: 'mathjax-newcm',
+        },
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          tags: 'none',
+          packages: {
+            '[+]': [
+              'mhchem'
+            ]
+          }
+        },
+        chtml: {
+          scale: 1.1
+        },
+        options: {
+          lazyMargin: '200px',
+          enableMenu: true,
+          menuOptions: {
+            settings: {
+              enrich: false  // Turn off Braille and voice narration text automatic generation
+            }
+          },
+        }
+      }
+
+      const script = document.createElement('script')
+      script.src = 'https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.min.js'
+      script.id = 'MathJax-script'
+      script.async = true
+      document.head.appendChild(script)
+    } else {
+      MathJax.typesetClear()
+      MathJax.typesetPromise([ article ])
+    }
+  }
+
+  btf.addGlobalFn('encrypt', loadMathjax, 'mathjax')
+  if (window.pjax) loadMathjax()
+  else if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadMathjax)
+  else loadMathjax()
+})()</script><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const getGiscusTheme = theme => theme === 'dark' ? 'dark' : 'light'
+
+  const createScriptElement = config => {
+    const ele = document.createElement('script')
+    Object.entries(config).forEach(([key, value]) => {
+      ele.setAttribute(key, value)
+    })
+    return ele
+  }
+
+  const loadGiscus = (el = document, key) => {
+    const mappingConfig = isShuoshuo
+      ? { 'data-mapping': 'specific', 'data-term': key }
+      : { 'data-mapping': (option && option['data-mapping']) || 'pathname' }
+
+    const giscusConfig = {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'juruozsy/juruozsy.github.io',
+      'data-repo-id': 'R_kgDOUl5Nuw',
+      'data-category-id': 'DIC_kwDOUl5Nu84DGM8a',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true,
+      ...option,
+      ...mappingConfig
+    }
+
+    const scriptElement = createScriptElement(giscusConfig)
+
+    el.querySelector('#giscus-wrap').appendChild(scriptElement)
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGiscus = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const changeGiscusTheme = theme => {
+    const iframe = document.querySelector('#giscus-wrap iframe')
+    if (iframe) {
+      const message = {
+        giscus: {
+          setConfig: {
+            theme: getGiscusTheme(theme)
+          }
+        }
+      }
+      iframe.contentWindow.postMessage(message, 'https://giscus.app')
+    }
+  }
+
+  btf.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if (isShuoshuo) {
+    'Giscus' === 'Giscus'
+      ? window.shuoshuoComment = { loadComment: loadGiscus }
+      : window.loadOtherComment = loadGiscus
+    return
+  }
+
+  if ('Giscus' === 'Giscus' || !false) {
+    if (false) btf.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
+  } else {
+    window.loadOtherComment = loadGiscus
+  }
+})()</script></div><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script><script>
+var __runMeting = function () {
+  if (window.aplayers) {
+    try {
+      window.aplayers.forEach(function (p) {
+        if (!p.options.fixed) p.destroy();
+      });
+    } catch (e) {}
+  }
+  if (typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length) {
+    loadMeting();
+  }
+};
+window.addEventListener('load', __runMeting);
+</script>
+<canvas class="fireworks" mobile="false"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = true;
+POWERMODE.mobile = false;
+document.body.addEventListener('input', POWERMODE);
+</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

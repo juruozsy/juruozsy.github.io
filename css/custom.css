@@ -17,3 +17,157 @@
   background-size: contain;
   vertical-align: middle;
 }
+
+/* ==========================================
+   博客美化：细节润色
+   ========================================== */
+
+/* 首页文章卡片悬浮上浮 */
+@media (min-width: 768px) {
+  #recent-posts > .recent-post-item {
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  #recent-posts > .recent-post-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, .12);
+  }
+}
+
+/* 正文图片圆角 */
+#article-container img {
+  border-radius: 8px;
+}
+
+/* 代码块圆角与溢出裁剪 */
+#article-container figure.highlight,
+#article-container pre {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* 引用块右侧圆角（左侧竖条颜色由 theme_color 控制） */
+#article-container blockquote {
+  border-radius: 0 8px 8px 0;
+}
+
+/* 表格斑马纹 */
+#article-container table tr:nth-child(2n) {
+  background: rgba(0, 0, 0, .03);
+}
+[data-theme="dark"] #article-container table tr:nth-child(2n) {
+  background: rgba(255, 255, 255, .04);
+}
+
+/* 固定导航栏毛玻璃效果 */
+#page-header.nav-fixed #nav {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* 首页大标题字距微调 */
+#site-title {
+  letter-spacing: .04em;
+}
+
+/* ==========================================
+   音乐页：网易云官方外链播放器
+   ========================================== */
+.netease-outchain {
+  margin-top: 28px;
+}
+.netease-outchain__tip {
+  font-size: 14px;
+  color: #8a8a8a;
+  margin-bottom: 8px;
+}
+[data-theme="dark"] .netease-outchain__tip {
+  color: #a8a8a8;
+}
+.netease-outchain iframe {
+  display: block;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+  background: #fff;
+}
+
+/* ==========================================
+   MathJax SVG 输出：覆盖主题为 CHTML 写的规则
+   （主题对 mjx-container 设了 inline-grid / max-width，
+    套在 SVG 输出上会让公式被挤压、拆行）
+   ========================================== */
+mjx-container[jax="SVG"] {
+  display: inline-block !important;
+  max-width: 100%;
+  overflow: visible;
+  padding-bottom: 0;
+  vertical-align: baseline;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block !important;
+  margin: 1.1em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+mjx-container[jax="SVG"] > svg {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+/* ==========================================
+   文章页吸底音乐播放器
+   ========================================== */
+/* 外层容器负责吸底；内部的 APlayer 用普通模式，
+   这样标题、进度条、菜单（列表）按钮都会正常显示 */
+#post-player {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  width: 400px;
+  max-width: calc(100vw - 24px);
+  z-index: 9999;
+  border-radius: 10px;
+  overflow: visible;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
+}
+
+#post-player .aplayer {
+  width: 100%;
+  border-radius: 10px;
+  position: relative;
+  /* 反转纵向顺序：播放条固定在底部，列表在它上方展开 */
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+#post-player .aplayer .aplayer-list {
+  max-height: 280px;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, .12);
+}
+
+/* 小屏不显示，避免挡住正文（脚本里也会跳过，这里双保险） */
+@media (max-width: 767px) {
+  #post-player {
+    display: none !important;
+  }
+}
+
+/* ==========================================
+   全站横幅：照片已全部由代码雨替代
+   ========================================== */
+/* 先铺深色底，避免脚本执行前闪一下原图/白屏 */
+#page-header {
+  background-color: #05070b;
+}
+
+/* 主题给所有 canvas 套了 ribbon_to_show 淡入动画（原意是彩带），
+   会把特效画布的透明度压到近乎 0，这里统一关掉 */
+#code-rain-canvas,
+#snow-canvas,
+#fireworks-canvas,
+#bg-lines-canvas {
+  animation: none !important;
+}
